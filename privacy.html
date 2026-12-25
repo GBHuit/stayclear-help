@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StayClear — Privacy Policy / 隐私政策</title>
+  <style>
+    :root { --bg:#f4f6fa; --card:#fff; --text:#0f172a; --muted:#475569; --brand:#1649a8; --border:#e2e8f0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0b0e14; --card:#161b24; --text:#f8fafc; --muted:#a8b3c5; --brand:#6fa3ff; --border:#252d3d; }
+    }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width:780px; margin:0 auto; padding:32px 20px 64px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:32px 26px; }
+    h1 { margin:0 0 8px; font-size:28px; }
+    h2 { margin:26px 0 8px; font-size:18px; }
+    p, li { color:var(--muted); font-size:15px; }
+    a { color:var(--brand); text-decoration:none; }
+    .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html">← StayClear</a>
+      <a href="support.html">Support / 支持</a>
+    </div>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 25, 2026</p>
+      <p>StayClear is designed with a strict privacy-first architecture: <strong>we do not collect, transmit, sell, or store any of your personal data on external servers.</strong></p>
+
+      <h2>1. Data Collected</h2>
+      <p><strong>None (Data Not Collected).</strong> StayClear has no user accounts, no backend database, no advertising SDKs, and no third-party analytics trackers.</p>
+
+      <h2>2. On-Device Photo Metadata (Optional)</h2>
+      <p>If you explicitly tap “Scan Past 365 Days” and grant Photo Library permission, StayClear reads only photo creation timestamps and GPS coordinates locally on your iPhone using an offline bundled country boundary index. Image pixels are never read or uploaded.</p>
+
+      <h2>3. Optional Low-Power Geofence &amp; Notifications</h2>
+      <p>Location access is disabled by default. Only if you manually toggle on “Low-Power Geofence” in Settings does StayClear listen for low-power significant location changes, matched offline on your device. Local compliance alerts are scheduled strictly on-device.</p>
+
+      <h2>4. Storage, Optional iCloud &amp; Deletion</h2>
+      <p>Your trips, custom tax rules, and settings are stored locally on your iPhone using Apple SwiftData and UserDefaults (declared via Apple Privacy Manifest APIs). You can export JSON backups or permanently delete all local records anytime inside Settings.</p>
+
+      <h2>5. In-App Purchases</h2>
+      <p>Payments and subscription management are handled directly by Apple via StoreKit 2. StayClear does not receive or process your payment card details.</p>
+
+      <h2>6. Contact</h2>
+      <p>For privacy inquiries, contact: <a href="mailto:maxsong005@gmail.com">maxsong005@gmail.com</a>.</p>
+
+      <hr style="border:none;border-top:1px solid var(--border);margin:36px 0;" />
+
+      <h1>隐私政策（简体中文）</h1>
+      <p><strong>生效日期：</strong>2026 年 12 月 25 日</p>
+      <p>StayClear 采用严格本地优先架构：<strong>我们不会在任何外部服务器上收集、传输、出售或保存您的个人数据。</strong></p>
+      <ul>
+        <li><strong>数据收集：</strong>零数据收集（Data Not Collected），无账号系统、无第三方广告或统计 SDK。</li>
+        <li><strong>相册元数据（可选）：</strong>仅在您主动点击「扫描过去 365 天」并授权后，于本机离线读取拍摄时间与 GPS 坐标以匹配内置国界索引，绝不读取图片画面或联网上传。</li>
+        <li><strong>定位与通知（可选）：</strong>低功耗地理围栏默认关闭，仅在设置页手动开启后才使用系统低功耗位置变更并离线匹配；本地提醒完全在设备端调度。</li>
+        <li><strong>存储与删除：</strong>所有行程与设置仅保存在您的设备本地（通过 Apple SwiftData 与 UserDefaults 存储）。您可随时导出 JSON 备份或一键彻底清空全部数据。</li>
+        <li><strong>内购交易：</strong>全部付费与续订由 Apple StoreKit 2 处理，我们不接触您的银行卡或账单信息。</li>
+        <li><strong>联系方式：</strong><a href="mailto:maxsong005@gmail.com">maxsong005@gmail.com</a>。</li>
+      </ul>
+    </article>
+  </div>
+</body>
+</html>

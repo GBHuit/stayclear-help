@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StayClear — Offline Schengen 90/180 & Tax Residency Tracker</title>
+  <style>
+    :root { --bg:#f4f6fa; --card:#fff; --text:#0f172a; --muted:#475569; --brand:#1649a8; --ok:#0a663e; --border:#e2e8f0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0b0e14; --card:#161b24; --text:#f8fafc; --muted:#a8b3c5; --brand:#6fa3ff; --ok:#4ade99; --border:#252d3d; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:40px; }
+    .logo { font-weight:800; font-size:20px; letter-spacing:-0.02em; }
+    .nav { display:flex; gap:16px; align-items:center; font-size:14px; }
+    .nav a { color:var(--muted); text-decoration:none; }
+    .nav a:hover { color:var(--brand); }
+    button.lang { border:1px solid var(--border); background:var(--card); color:var(--text); padding:6px 12px; border-radius:999px; cursor:pointer; font-size:13px; }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:24px; padding:36px 28px; margin-bottom:24px; }
+    .badge { display:inline-block; background:rgba(10,102,62,0.12); color:var(--ok); padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:14px; }
+    h1 { font-size:36px; line-height:1.15; margin:0 0 12px; letter-spacing:-0.03em; }
+    p.lead { font-size:18px; color:var(--muted); margin:0 0 24px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:24px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:17px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    footer { text-align:center; font-size:13px; color:var(--muted); margin-top:40px; }
+    footer a { color:var(--brand); text-decoration:none; }
+    [data-lang="zh"] { display:none; }
+    body.zh [data-lang="en"] { display:none; }
+    body.zh [data-lang="zh"] { display:block; }
+    body.zh span[data-lang="zh"] { display:inline; }
+    body.zh span[data-lang="en"] { display:none; }
+    span[data-lang="zh"] { display:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">StayClear</div>
+      <nav class="nav">
+        <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">支持与FAQ</span></a>
+        <button class="lang" onclick="toggleLang()"><span data-lang="en">中文</span><span data-lang="zh">English</span></button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge"><span data-lang="en">100% On-Device · Data Not Collected</span><span data-lang="zh">100% 本机离线 · 零数据收集</span></div>
+      <h1 data-lang="en">Stay clear at every border. Know before you fly.</h1>
+      <h1 data-lang="zh">买票前 3 秒，稳稳守住申根与税务红线。</h1>
+      <p class="lead" data-lang="en">Offline EU EES Schengen 90/180 rolling tracker, UK SRT (6 April midnight rule), and US SPT (3-year weighted sixths) built strictly on your iPhone—no account, no cloud server, zero background GPS drain.</p>
+      <p class="lead" data-lang="zh">专为欧盟 EES 时代打造的 29 国申根 90/180、英国 SRT（4/6 税年午夜口径）与美国 SPT（3 年加权六分法）追踪器。无需注册、不传云端、默认不耗电开后台定位。</p>
+      <p style="font-size:14px;color:var(--muted);margin:0;">
+        <span data-lang="en">Pricing: Free manual tracking · Pro \$34.99/yr (7-day trial), \$59.99 lifetime, or \$5.99/mo.</span>
+        <span data-lang="zh">定价：手动记录与余额计算永久免费 · Pro \$34.99/年（7 天免费试用）、\$59.99 永久买断、\$5.99/月。</span>
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3><span data-lang="en">29 Schengen States (EU EES)</span><span data-lang="zh">29 国欧盟 EES 申根规则</span></h3>
+        <p data-lang="en">Includes Romania &amp; Bulgaria, excludes Ireland &amp; Cyprus, with a toggle for contiguous microstates.</p>
+        <p data-lang="zh">含罗马尼亚、保加利亚；排除非申根爱尔兰与塞浦路斯；连续微型国可一键开关。</p>
+      </div>
+      <div class="card">
+        <h3><span data-lang="en">Day-by-Day Trip Simulator</span><span data-lang="zh">逐日滑块沙盘模拟</span></h3>
+        <p data-lang="en">Slide dates to inspect rolling 180-day occupancy, spot mid-trip overstays, and jump to the earliest safe start.</p>
+        <p data-lang="zh">实时查看 180 天滚动占用曲线，捕获中段超期并一键跳转最早安全出发日。</p>
+      </div>
+      <div class="card">
+        <h3><span data-lang="en">Offline Photo EXIF Import</span><span data-lang="zh">离线相册 EXIF 回溯</span></h3>
+        <p data-lang="en">Bundled 386 KB country index maps photo timestamps &amp; GPS strictly offline and flags ≤6h airport transits.</p>
+        <p data-lang="zh">内置 386 KB 离线国界索引，仅读时间与 GPS 元数据，自动标出 ≤6 小时疑似转机。</p>
+      </div>
+      <div class="card">
+        <h3><span data-lang="en">UK SRT, US SPT &amp; PDF Export</span><span data-lang="zh">英美税务引擎与 PDF 报告</span></h3>
+        <p data-lang="en">Exact tax-year and sixths arithmetic plus offline vector PDF audit timelines for advisor review.</p>
+        <p data-lang="zh">精确税年与整数六分法计算，离线生成中英双语矢量 PDF 合规审计报告。</p>
+      </div>
+    </div>
+
+    <footer>
+      <p><span data-lang="en">For informational day-count tracking only. Not legal, immigration, or tax advice.</span><span data-lang="zh">仅供参考计算，不构成正式法律、移民或税务意见。</span></p>
+      <p>© 2026 StayClear · <a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a> · <a href="support.html">Support</a></p>
+    </footer>
+  </div>
+  <script>
+    function toggleLang() { document.body.classList.toggle('zh'); }
+    if ((navigator.language || '').toLowerCase().startsWith('zh')) { document.body.classList.add('zh'); }
+  </script>
+</body>
+</html>
