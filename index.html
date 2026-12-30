@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>StayClear — Offline Schengen 90/180 & Tax Residency Tracker</title>
+  <title>StayClear — Offline Schengen 90/180 &amp; Tax Residency Tracker</title>
   <style>
     :root { --bg:#f4f6fa; --card:#fff; --text:#0f172a; --muted:#475569; --brand:#1649a8; --ok:#0a663e; --border:#e2e8f0; }
     @media (prefers-color-scheme: dark) {
@@ -12,7 +12,7 @@
     * { box-sizing:border-box; }
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
     .wrap { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
-    header { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:40px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:40px; }
     .logo { font-weight:800; font-size:20px; letter-spacing:-0.02em; }
     .nav { display:flex; gap:16px; align-items:center; font-size:14px; }
     .nav a { color:var(--muted); text-decoration:none; }
@@ -42,54 +42,56 @@
       <div class="logo">StayClear</div>
       <nav class="nav">
         <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
-        <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">支持与FAQ</span></a>
-        <button class="lang" onclick="toggleLang()"><span data-lang="en">中文</span><span data-lang="zh">English</span></button>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">支持与常见问题</span></a>
+        <button class="lang" onclick="toggleLang()"><span data-lang="en" lang="zh-Hans">中文</span><span data-lang="zh" lang="en">English</span></button>
       </nav>
     </header>
 
     <section class="hero">
       <div class="badge"><span data-lang="en">100% On-Device · Data Not Collected</span><span data-lang="zh">100% 本机离线 · 零数据收集</span></div>
       <h1 data-lang="en">Stay clear at every border. Know before you fly.</h1>
-      <h1 data-lang="zh">买票前 3 秒，稳稳守住申根与税务红线。</h1>
-      <p class="lead" data-lang="en">Offline EU EES Schengen 90/180 rolling tracker, UK SRT (6 April midnight rule), and US SPT (3-year weighted sixths) built strictly on your iPhone—no account, no cloud server, zero background GPS drain.</p>
-      <p class="lead" data-lang="zh">专为欧盟 EES 时代打造的 29 国申根 90/180、英国 SRT（4/6 税年午夜口径）与美国 SPT（3 年加权六分法）追踪器。无需注册、不传云端、默认不耗电开后台定位。</p>
+      <h1 data-lang="zh">出发前，先算清还可以停留几天。</h1>
+      <p class="lead" data-lang="en">Check your Schengen 90/180 balance, UK midnights and weighted US days offline with a 365-day calendar. See how your dates change the totals before you book.</p>
+      <p class="lead" data-lang="zh">在 iPhone 的 365 天日历中离线查看申根 90/180 剩余天数、英国午夜停留天数和美国加权天数。买票前，换几个日期看结果。</p>
       <p style="font-size:14px;color:var(--muted);margin:0;">
-        <span data-lang="en">Pricing: Free manual tracking · Pro \$34.99/yr (7-day trial), \$59.99 lifetime, or \$5.99/mo.</span>
-        <span data-lang="zh">定价：手动记录与余额计算永久免费 · Pro \$34.99/年（7 天免费试用）、\$59.99 永久买断、\$5.99/月。</span>
+        <span data-lang="en"><strong>Free</strong> · Track trips, simulate one traveler across four rule sets and open Border Mode. CSV / .ics / JSON imports are always free with no trip limit. Photo scanning and Smart Paste share one free import of up to 3 trips.<br /><strong>Pro</strong> · US plans renew automatically at $34.99/year or $5.99/month. Lifetime access costs $59.99 once. Eligible annual subscribers can try 7 days free and opt into a day 5 reminder. Check the App Store for local prices and eligibility.</span>
+        <span data-lang="zh"><strong>免费</strong> · 记录行程，使用单人四法域沙盘和英文边检屏。CSV / .ics / JSON 迁入永久免费，段数不限。相册与智能快贴共享一次免费导入，最多 3 段。<br /><strong>Pro</strong> · 美国区年订阅 $34.99、月订阅 $5.99，均自动续订。也可一次付费 $59.99 永久买断。符合条件的年订阅用户可免费试用 7 天，自选第 5 天提醒。当地价格与试用资格以 App Store 显示为准。</span>
       </p>
     </section>
 
     <div class="grid">
       <div class="card">
-        <h3><span data-lang="en">29 Schengen States (EU EES)</span><span data-lang="zh">29 国欧盟 EES 申根规则</span></h3>
-        <p data-lang="en">Includes Romania &amp; Bulgaria, excludes Ireland &amp; Cyprus, with a toggle for contiguous microstates.</p>
-        <p data-lang="zh">含罗马尼亚、保加利亚；排除非申根爱尔兰与塞浦路斯；连续微型国可一键开关。</p>
+        <h3><span data-lang="en">29 Schengen States &amp; Exemptions</span><span data-lang="zh">申根 29 国、海外领地与法定豁免</span></h3>
+        <p data-lang="en">StayClear counts Romania and Bulgaria, excludes Ireland, Cyprus and 16 overseas territories, and lets Pro users model residence permits under SBC Art. 6(2) and supported UK and US adjustments.</p>
+        <p data-lang="zh">应用计入罗马尼亚和保加利亚，排除爱尔兰、塞浦路斯和 16 处非申根海外领地。Pro 可模拟 SBC Art. 6(2) 居留许可豁免及支持的英美计天调整。</p>
       </div>
       <div class="card">
-        <h3><span data-lang="en">Day-by-Day Trip Simulator</span><span data-lang="zh">逐日滑块沙盘模拟</span></h3>
-        <p data-lang="en">Slide dates to inspect rolling 180-day occupancy, spot mid-trip overstays, and jump to the earliest safe start.</p>
-        <p data-lang="zh">实时查看 180 天滚动占用曲线，捕获中段超期并一键跳转最早安全出发日。</p>
+        <h3><span data-lang="en">Solo &amp; Joint Trip Simulator (+1/+3d Delay)</span><span data-lang="zh">单人与多人联合沙盘（含 +1/+3 天延误压测）</span></h3>
+        <p data-lang="en">Try returning 1 or 3 days later. See missing exits and the earliest date that fits the Schengen, UK, US and 183-day estimates. Pro compares up to 6 profiles for a shared departure date.</p>
+        <p data-lang="zh">试算延迟 1 天或 3 天回程的影响，找出漏记的出境日期，预览申根、英国、美国及 183 天规则下可行的最早出发日。Pro 支持最多 6 个档案联算。</p>
       </div>
       <div class="card">
-        <h3><span data-lang="en">Offline Photo EXIF Import</span><span data-lang="zh">离线相册 EXIF 回溯</span></h3>
-        <p data-lang="en">Bundled 386 KB country index maps photo timestamps &amp; GPS strictly offline and flags ≤6h airport transits.</p>
-        <p data-lang="zh">内置 386 KB 离线国界索引，仅读时间与 GPS 元数据，自动标出 ≤6 小时疑似转机。</p>
+        <h3><span data-lang="en">Photo Scanning, Smart Paste &amp; File Imports</span><span data-lang="zh">相册扫描、快贴与文件导入</span></h3>
+        <p data-lang="en">Photo scanning filters screenshots and shared photos. It sets aside apparent jumps over 1,100 km/h for review. Import CSV and .ics files or restore a StayClear JSON backup at any time.</p>
+        <p data-lang="zh">相册扫描会过滤截图和共享照片，将推算速度超过 1,100 km/h 的异常记录单独列出供核对。随时可以导入 CSV 和 .ics 文件，或恢复 StayClear 的 JSON 备份。</p>
       </div>
       <div class="card">
-        <h3><span data-lang="en">UK SRT, US SPT &amp; PDF Export</span><span data-lang="zh">英美税务引擎与 PDF 报告</span></h3>
-        <p data-lang="en">Exact tax-year and sixths arithmetic plus offline vector PDF audit timelines for advisor review.</p>
-        <p data-lang="zh">精确税年与整数六分法计算，离线生成中英双语矢量 PDF 合规审计报告。</p>
+        <h3><span data-lang="en">Border Mode, Vault &amp; 4-Appendix PDF</span><span data-lang="zh">英文边检屏、本机证据保险箱与四附录 PDF</span></h3>
+        <p data-lang="en">Open a personal English summary with no sales prompts, independent of EES. The 48-hour check looks for a non-Schengen stop on the exit date and the next two calendar dates. Dates alone cannot confirm the exact interval. Pro adds a local evidence vault and SHA-256 reports.</p>
+        <p data-lang="zh">个人边检摘要全英文展示，独立于 EES，零推销。48 小时核查会检索离境当日和随后两个公历日的非申根记录，仅凭日期无法确认实际间隔。Pro 提供本机证据保险箱和 SHA-256 报告。</p>
       </div>
     </div>
 
     <footer>
       <p><span data-lang="en">For informational day-count tracking only. Not legal, immigration, or tax advice.</span><span data-lang="zh">仅供参考计算，不构成正式法律、移民或税务意见。</span></p>
-      <p>© 2026 StayClear · <a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a> · <a href="support.html">Support</a></p>
+      <p>© 2026 StayClear · <a href="privacy.html"><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"><span data-lang="en">Apple Standard EULA</span><span data-lang="zh">Apple 标准许可协议</span></a> · <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">支持</span></a></p>
     </footer>
   </div>
   <script>
-    function toggleLang() { document.body.classList.toggle('zh'); }
-    if ((navigator.language || '').toLowerCase().startsWith('zh')) { document.body.classList.add('zh'); }
+    function toggleLang() {
+      document.documentElement.lang = document.body.classList.toggle('zh') ? 'zh-Hans' : 'en';
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('zh')) { toggleLang(); }
   </script>
 </body>
 </html>

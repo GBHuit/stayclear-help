@@ -16,6 +16,7 @@
     h2 { margin:26px 0 8px; font-size:18px; }
     p, li { color:var(--muted); font-size:15px; }
     a { color:var(--brand); text-decoration:none; }
+    code { overflow-wrap:anywhere; }
     .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; font-size:14px; }
   </style>
 </head>
@@ -27,20 +28,22 @@
     </div>
     <article class="card">
       <h1>Privacy Policy</h1>
-      <p><strong>Effective Date:</strong> December 25, 2026</p>
-      <p>StayClear is designed with a strict privacy-first architecture: <strong>we do not collect, transmit, sell, or store any of your personal data on external servers.</strong></p>
+      <p><strong>Effective Date:</strong> December 28, 2026</p>
+      <p><strong>StayClear does not collect, sell or send your travel data to external servers.</strong></p>
 
       <h2>1. Data Collected</h2>
       <p><strong>None (Data Not Collected).</strong> StayClear has no user accounts, no backend database, no advertising SDKs, and no third-party analytics trackers.</p>
 
-      <h2>2. On-Device Photo Metadata (Optional)</h2>
-      <p>If you explicitly tap “Scan Past 365 Days” and grant Photo Library permission, StayClear reads only photo creation timestamps and GPS coordinates locally on your iPhone using an offline bundled country boundary index. Image pixels are never read or uploaded.</p>
+      <h2>2. On-Device Photo Metadata, Smart Paste &amp; Imports (Optional)</h2>
+      <p>When you choose a range (1 year, 3 years or all history), start a scan and allow photo access, StayClear uses photo metadata on your iPhone to reconstruct trips. It uses dates, location and source information to identify countries and filter screenshots and shared photos. The scanner does not read image pixels or upload photos. Smart Paste text, CSV and .ics files and StayClear JSON backups are processed offline.</p>
 
-      <h2>3. Optional Low-Power Geofence &amp; Notifications</h2>
-      <p>Location access is disabled by default. Only if you manually toggle on “Low-Power Geofence” in Settings does StayClear listen for low-power significant location changes, matched offline on your device. Local compliance alerts are scheduled strictly on-device.</p>
+      <h2>3. Optional Low-Power Geofence &amp; Local Notifications</h2>
+      <p>Location access (When In Use only) is disabled by default. Only if you manually toggle on “Low-Power Geofence” in Settings does StayClear match location updates offline on your device. Compliance alerts and the optional Day-5 trial reminder are scheduled strictly on-device.</p>
 
-      <h2>4. Storage, Optional iCloud &amp; Deletion</h2>
-      <p>Your trips, custom tax rules, and settings are stored locally on your iPhone using Apple SwiftData and UserDefaults (declared via Apple Privacy Manifest APIs). You can export JSON backups or permanently delete all local records anytime inside Settings.</p>
+      <h2 id="storage">4. Storage, Profiles, Local Evidence Vault, Exports &amp; Deletion</h2>
+      <p>StayClear keeps your profiles, trips, exemptions, tax rules and settings on your iPhone using SwiftData and UserDefaults. The Local Evidence Vault (<code>LocalEvidenceVault</code>) stores copies of the documents you attach in the on-device App Group sandbox <code>group.com.stayclear.shared</code>. It uses Apple Complete File Protection and computes a SHA-256 fingerprint for each file. StayClear never uploads or syncs your attachments to a cloud service or server.</p>
+      <p>Share cards omit specific travel dates, cities and passport numbers. StayClear generates audit PDFs with four appendices and accountant CSV files offline. A JSON backup includes attachment details and fingerprints, without the files themselves. Keep your originals if you need them later.</p>
+      <p>In Trips → Settings, confirm <strong>Delete All Local Data</strong> to clear local records and remove the vault attachments together. If a file is in use or inaccessible, cleanup may finish later. This leaves your original documents, previous exports and existing device backups untouched. Depending on your settings, system-managed device backups may include local app files. StayClear does not manage those backups.</p>
 
       <h2>5. In-App Purchases</h2>
       <p>Payments and subscription management are handled directly by Apple via StoreKit 2. StayClear does not receive or process your payment card details.</p>
@@ -50,14 +53,16 @@
 
       <hr style="border:none;border-top:1px solid var(--border);margin:36px 0;" />
 
-      <h1>隐私政策（简体中文）</h1>
-      <p><strong>生效日期：</strong>2026 年 12 月 25 日</p>
-      <p>StayClear 采用严格本地优先架构：<strong>我们不会在任何外部服务器上收集、传输、出售或保存您的个人数据。</strong></p>
-      <ul>
+      <h1 lang="zh-Hans">隐私政策（简体中文）</h1>
+      <p lang="zh-Hans"><strong>生效日期：</strong>2026 年 12 月 28 日</p>
+      <p lang="zh-Hans"><strong>StayClear 不收集或出售您的行程数据，也不会将其发送到外部服务器。</strong></p>
+      <ul lang="zh-Hans">
         <li><strong>数据收集：</strong>零数据收集（Data Not Collected），无账号系统、无第三方广告或统计 SDK。</li>
-        <li><strong>相册元数据（可选）：</strong>仅在您主动点击「扫描过去 365 天」并授权后，于本机离线读取拍摄时间与 GPS 坐标以匹配内置国界索引，绝不读取图片画面或联网上传。</li>
-        <li><strong>定位与通知（可选）：</strong>低功耗地理围栏默认关闭，仅在设置页手动开启后才使用系统低功耗位置变更并离线匹配；本地提醒完全在设备端调度。</li>
-        <li><strong>存储与删除：</strong>所有行程与设置仅保存在您的设备本地（通过 Apple SwiftData 与 UserDefaults 存储）。您可随时导出 JSON 备份或一键彻底清空全部数据。</li>
+        <li><strong>相册元数据、快贴与导入（可选）</strong>　您选择时间范围（1 年、3 年或全部）、启动扫描并授权后，StayClear 会在本机使用拍摄时间、位置和来源等元数据识别国家、过滤截图和共享照片，重建行程。扫描不读取图片像素，也不上传照片。快贴文本、CSV 和 .ics 文件以及 StayClear 的 JSON 备份都在本机离线处理。</li>
+        <li><strong>定位与本地通知（可选）：</strong>定位权限（仅使用期间）默认关闭，仅在设置页手动开启低功耗地理围栏后才离线匹配；合规提醒与第 5 天试用提醒全部在设备端调度。</li>
+        <li id="storage-zh"><strong>本机存储与证据保险箱</strong>　StayClear 使用 SwiftData 和 UserDefaults 在 iPhone 上保存档案、行程、法定豁免、税务规则和设置。证据保险箱（<code>LocalEvidenceVault</code>）将您添加的附件副本保存在本机 App Group 沙盒 <code>group.com.stayclear.shared</code>，启用 Apple 完整文件保护，并在本机计算每个文件的 SHA-256 指纹。StayClear 不会将附件上传或同步至任何云端服务或服务器。</li>
+        <li><strong>分享与导出</strong>　脱敏分享卡不含具体行程日期、城市或护照号码。四附录审计 PDF 和会计 CSV 均离线生成。JSON 备份只含附件信息和指纹，不含附件文件本身。请保留需要的原件。</li>
+        <li><strong>删除与备份</strong>　在「行程 → 设置」中确认「删除全部本地数据」，清空记录时会一并删除保险箱内的附件。文件被占用或暂时无法访问时，清理可能延后完成。此操作不会删除原始文件、已导出的副本或已有的设备备份。系统设备备份由您单独设置，可能包含本地应用文件，StayClear 无法管理这些备份。</li>
         <li><strong>内购交易：</strong>全部付费与续订由 Apple StoreKit 2 处理，我们不接触您的银行卡或账单信息。</li>
         <li><strong>联系方式：</strong><a href="mailto:maxsong005@gmail.com">maxsong005@gmail.com</a>。</li>
       </ul>

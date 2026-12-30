@@ -14,6 +14,7 @@
     .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:32px 26px; }
     h1 { margin:0 0 12px; font-size:28px; }
     h2 { margin:22px 0 6px; font-size:16px; }
+    h2[lang="zh-Hans"] { margin-top:8px; }
     p { color:var(--muted); margin:0 0 12px; font-size:15px; }
     a { color:var(--brand); text-decoration:none; }
     .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; font-size:14px; }
@@ -27,24 +28,77 @@
     </div>
     <article class="card">
       <h1>Support &amp; FAQ / 支持与常见问题</h1>
-      <p>Need help? Email <a href="mailto:maxsong005@gmail.com">maxsong005@gmail.com</a>.</p>
+      <p>Need help? <span lang="zh-Hans">需要帮助？请发邮件至</span> <a href="mailto:maxsong005@gmail.com">maxsong005@gmail.com</a>.</p>
 
       <h2>Which countries count toward Schengen 90/180?</h2>
-      <p>All 29 full Schengen states (including Romania and Bulgaria). Ireland and Cyprus are EU non-Schengen (0 days). Monaco, Andorra, San Marino, and Vatican City are contiguous and can be toggled in settings.</p>
+      <p>StayClear counts 29 member states, including Romania and Bulgaria. It excludes Ireland and Cyprus. The app also counts Monaco, Andorra, San Marino and Vatican City by default as a precaution. You can turn this off in Settings.</p>
+      <h2 lang="zh-Hans">哪些国家计入申根 90/180 天数？</h2>
+      <p lang="zh-Hans">StayClear 计入包括罗马尼亚和保加利亚在内的 29 个申根成员国，排除爱尔兰和塞浦路斯。为谨慎起见，应用默认也计入摩纳哥、安道尔、圣马力诺和梵蒂冈，您可以在设置中关闭此选项。</p>
 
-      <h2>How are UK SRT and US SPT calculated?</h2>
-      <p>UK SRT slices trips by the 6 April – 5 April tax year using the midnight presence rule. US SPT computes exact integer sixths: current year + prior year/3 + second prior year/6 (must also meet current year ≥ 31 days).</p>
+      <h2>Which overseas territories are excluded?</h2>
+      <p>StayClear treats these 16 overseas territories as outside Schengen. Use the territory’s own code when entering a trip.</p>
+      <p>French Guiana (GF), Guadeloupe (GP), Martinique (MQ), Réunion (RE), Mayotte (YT), French Polynesia (PF), New Caledonia (NC), Saint Barthélemy (BL), Saint Martin (MF), Saint Pierre and Miquelon (PM), Greenland (GL), Faroe Islands (FO), Aruba (AW), Curaçao (CW), Sint Maarten (SX), and Caribbean Netherlands (BQ).</p>
+      <h2 lang="zh-Hans">哪些非申根海外领地不计入申根天数？</h2>
+      <p lang="zh-Hans">StayClear 将以下 16 处海外领地按申根区外处理。录入行程时请选择当地对应的地区代码。</p>
+      <p lang="zh-Hans">法属圭亚那（GF）、瓜德罗普（GP）、马提尼克（MQ）、留尼汪（RE）、马约特（YT）、法属波利尼西亚（PF）、新喀里多尼亚（NC）、圣巴泰勒米（BL）、法属圣马丁（MF）、圣皮埃尔和密克隆（PM）、格陵兰（GL）、法罗群岛（FO）、阿鲁巴（AW）、库拉索（CW）、荷属圣马丁（SX）、荷兰加勒比区（BQ）。</p>
+
+      <h2>How does a residence permit or D visa affect my count (SBC Art. 6(2))?</h2>
+      <p>In Pro, choose the correct traveler and enter the issuing country and validity dates in Tax. StayClear excludes stays in that country while the permit or visa is valid. Days spent in other Schengen countries can still count. For example, a French permit entry applies to France and leaves your days in Spain in the count. Check the result against your documents and the relevant authority’s guidance.</p>
+      <h2 lang="zh-Hans">居留许可或 D 类签证如何影响计天（SBC Art. 6(2)）？</h2>
+      <p lang="zh-Hans">使用 Pro 时，请先选对旅客档案，再到「税务」填写签发国和有效期。应用会排除该旅客在许可或签证有效期内于签发国的停留，其他申根国家的停留仍可能计入。例如，录入法国居留许可后，应用仍会计入在西班牙的停留天数。请对照本人证件和主管部门的说明核实。</p>
+
+      <h2>Which imports are free?</h2>
+      <p>CSV / .ics / JSON imports are always free with no trip limit. Use .ics for calendar files and JSON for StayClear backups. Photo scanning and Smart Paste share one free import of up to 3 trips. You can preview the results first. Photo scanning filters screenshots and shared photos and sets aside apparent jumps over 1,100 km/h for review. Pro removes the photo and paste import limit.</p>
+      <h2 lang="zh-Hans">哪些导入功能免费？</h2>
+      <p lang="zh-Hans">CSV / .ics / JSON 迁入永久免费，段数不限。.ics 用于日历文件，JSON 用于恢复 StayClear 备份。相册扫描和智能快贴可以先预览，共享一次免费导入，最多 3 段。扫描会过滤截图和共享照片，将推算速度超过 1,100 km/h 的异常记录单独列出供核对。Pro 可不限次数导入相册和快贴行程。</p>
+
+      <h2>What can I check before booking?</h2>
+      <p>The free solo simulator compares your planned return with delays of 1 or 3 days. Check the earliest date that fits your recorded limits across Schengen, UK, US and 183-day estimates. Use the 365-day calendar to review individual days. Pro lets you compare up to 6 profiles and save plans.</p>
+      <h2 lang="zh-Hans">买票前可以试算什么？</h2>
+      <p lang="zh-Hans">免费单人沙盘可对比按时回程、延误 1 天和延误 3 天的结果，查看按当前行程和申根、英国、美国、183 天规则推算的最早可行出发日。您也可以在 365 天日历中逐日核对。Pro 支持最多 6 个档案联算和保存计划。</p>
+
+      <h2>How does StayClear estimate UK and US days?</h2>
+      <p>For the UK SRT estimate, StayClear counts midnights in the tax year from 6 April to 5 April. For the US SPT estimate, it combines days from three years using exact sixths. When relevant, the app flags Form 8840 for review. Pro lets you record supported adjustments such as UK transit, exceptional circumstances and US exclusions related to Form 8843.</p>
+      <h2 lang="zh-Hans">应用如何估算英国与美国的停留天数？</h2>
+      <p lang="zh-Hans">英国 SRT 估算以 4 月 6 日至次年 4 月 5 日为一个税年，按午夜是否在境内计数。美国 SPT 估算用整数六分法加权合计三年的天数。符合应用内条件时，您会看到核对美国 8840 表的提示。Pro 可记录英国过境、特殊情况等调整，以及与美国 8843 表有关的在境天数排除项。</p>
+
+      <h2>What does the 48-hour check show?</h2>
+      <p>Tap Border in Overview for an English summary with no sales prompts. StayClear looks for the first recorded stop outside Schengen on the exit date or the next two calendar dates. Dates alone cannot confirm arrival within exactly 48 hours. This personal summary is independent of the EU Entry/Exit System (EES) and has no access to government records.</p>
+      <h2 lang="zh-Hans">边检屏中的 48 小时核查能说明什么？</h2>
+      <p lang="zh-Hans">轻点「概览 → 边检核查」，即可查看无推销提示的英文摘要。应用在离境当日和随后两个公历日内查找第一条非申根停留记录。仅凭日期无法确认是否在离境后 48 小时内抵达。这份个人摘要独立于欧盟出入境系统（EES），无法访问政府记录。</p>
+
+      <h2>When can StayClear use my location?</h2>
+      <p>Location is optional and off by default. If you enable it in Settings and grant When In Use access, StayClear checks your location on your iPhone while you use the app.</p>
+      <h2 lang="zh-Hans">StayClear 何时可以使用我的位置？</h2>
+      <p lang="zh-Hans">定位为可选功能，默认关闭。只有在设置中开启并授予「使用 App 期间」权限后，StayClear 才会在您使用应用期间于本机核对位置。</p>
+
+      <h2>Does StayClear upload evidence files?</h2>
+      <p>StayClear does not upload or sync attachments to the cloud. Your device backups may include them, depending on your system settings. <a href="privacy.html#storage">See storage and deletion details.</a></p>
+      <h2 lang="zh-Hans">StayClear 会上传证据附件吗？</h2>
+      <p lang="zh-Hans">StayClear 不会将附件上传或同步至云端。系统设备备份可能包含附件，具体取决于您的备份设置。<a href="privacy.html#storage-zh">查看存储与删除说明。</a></p>
+
+      <h2>Can I remove saved records after Pro expires?</h2>
+      <p>Yes. Select the traveler who owns the record. In Tax, use the trash button beside a permit. For an attachment, open the relevant day and use the trash button beside the file. Confirm deletion. Removing a permit can change the day count. Removing an attachment unlinks the file and keeps the audit entry. Adding or editing these records requires Pro.</p>
+      <h2 lang="zh-Hans">Pro 到期后还能删除已有记录吗？</h2>
+      <p lang="zh-Hans">可以。先切换到记录所属的旅客档案。在「税务」中轻点居留许可旁的垃圾桶，或打开相应日期，轻点附件旁的垃圾桶，再确认删除。删除许可后，计入的天数可能改变。删除附件会解除文件关联，保留审计记录。新增或修改这些记录仍需 Pro。</p>
 
       <h2>How do I restore purchases or cancel my subscription?</h2>
-      <p>Open StayClear → Trips → Settings → Restore Purchases. To manage or cancel auto-renewing subscriptions, open iPhone Settings → Apple ID → Subscriptions.</p>
+      <p>Open Trips → Settings → Restore Purchases in StayClear. To review or cancel an auto-renewing plan, tap Manage Subscriptions in the same settings. Eligible annual subscribers with a 7-day trial can opt into a local reminder, normally on day 5. Allow notifications to receive it. The reminder does not cancel the subscription.</p>
+      <h2 lang="zh-Hans">如何恢复购买或取消订阅？</h2>
+      <p lang="zh-Hans">打开 StayClear 的「行程 → 设置 → 恢复购买」。要查看或取消自动续订，请在同一页轻点「管理订阅」。符合条件的年订阅用户可在 7 天试用期间选择本地提醒，通常在第 5 天收到。请允许通知。提醒不会自动取消订阅。</p>
 
-      <h2>如何恢复购买或取消订阅？</h2>
-      <p>前往 StayClear → 行程 → 设置 → 恢复购买。如需管理或取消自动续期订阅，请前往 iPhone「设置 → Apple ID → 订阅」。</p>
+      <h2>Why did a short stop get flagged as possible transit?</h2>
+      <p>During a photo scan, a stop lasting up to 6 hours between observations in other countries may be flagged if the gap on each side is at most 24 hours. Check whether you entered the country before you decide to count the stop.</p>
+      <h2 lang="zh-Hans">为什么短暂停留会被标记为“疑似转机”？</h2>
+      <p lang="zh-Hans">扫描相册时，如果同一国家的一段照片记录跨度不超过 6 小时，前后两侧都有其他国家的记录，且两侧间隔分别不超过 24 小时，应用可能提示疑似转机。请根据实际是否入境决定是否计入。</p>
 
-      <h2>为什么短时转机会被标记为“疑似转机”？</h2>
-      <p>夹在两段不同国家行程 24 小时之内、且停留不超过 6 小时的节点会被高亮提醒，方便您一键剔除未入境转机或确认保留实际停留天数。</p>
+      <h2>What does a SHA-256 fingerprint tell me?</h2>
+      <p>Pro stores attached documents in the Local Evidence Vault on your iPhone. The audit PDF has four appendices (A–D). Appendix D lists file fingerprints and adjustments. Compare the ledger fingerprint in the PDF and accountant CSV to check whether they refer to the same records. A fingerprint cannot certify a trip or authenticate a document.</p>
+      <h2 lang="zh-Hans">SHA-256 指纹有什么用？</h2>
+      <p lang="zh-Hans">Pro 将附件保存在 iPhone 本机证据保险箱中。审计 PDF 有四份附录（A–D），附录 D 列出文件指纹与调整记录。对比 PDF 与会计 CSV 上的账本指纹，可以核对两者是否基于同一份记录。指纹不能证明行程或文件的真实性。</p>
 
-      <p style="margin-top:24px;font-size:13px;">Disclaimer: StayClear is for informational day-count tracking only and does not constitute legal, immigration, or tax advice.</p>
+      <p style="margin-top:24px;font-size:13px;"><strong>Disclaimer</strong> · StayClear provides personal day-count estimates for reference only. It offers no legal, immigration, or tax advice. Check your circumstances with the relevant authority or a qualified adviser.</p>
+      <p lang="zh-Hans" style="font-size:13px;"><strong>免责声明</strong>　StayClear 仅提供个人停留天数估算，供您参考，不构成法律、移民或税务建议。请向主管部门或具备资质的专业人士核实个人情况。</p>
     </article>
   </div>
 </body>
