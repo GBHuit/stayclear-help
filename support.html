@@ -17,6 +17,7 @@
     h2[lang="zh-Hans"] { margin-top:8px; }
     p { color:var(--muted); margin:0 0 12px; font-size:15px; }
     a { color:var(--brand); text-decoration:none; }
+    code { overflow-wrap:anywhere; }
     .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; font-size:14px; }
   </style>
 </head>
@@ -68,14 +69,14 @@
       <p lang="zh-Hans">轻点「概览 → 边检核查」，即可查看无推销提示的英文摘要。应用在离境当日和随后两个公历日内查找第一条符合条件的非申根到达记录。已确认的停留或行程中记载的照片到达信息可以作为依据，仅有预订记录不算。仅凭日期无法确认是否在离境后 48 小时内抵达。这份个人摘要独立于欧盟出入境系统（EES），无法访问政府记录。</p>
 
       <h2>When can StayClear use my location?</h2>
-      <p>Location is optional and off by default. If you enable it in Settings and grant When In Use access, StayClear checks your location on your iPhone while you use the app.</p>
+      <p>Location is optional and off by default. Only if you enable “Check-in on Launch (Off by Default)” in Settings and grant When In Use access does StayClear perform an on-demand, single foreground check of your country on your iPhone when you open the app (or when you run a StayClear Shortcut/Siri request), with no background tracking or continuous GPS.</p>
       <h2 lang="zh-Hans">StayClear 何时可以使用我的位置？</h2>
-      <p lang="zh-Hans">定位为可选功能，默认关闭。只有在设置中开启并授予「使用 App 期间」权限后，StayClear 才会在您使用应用期间于本机核对位置。</p>
+      <p lang="zh-Hans">定位为可选功能，默认关闭。只有在设置中开启「打开 App 时按需核验所在国家（默认关，无后台追踪）」并授予「使用 App 期间」权限后，StayClear 才会在打开 App（或通过快捷指令 / Siri 触发）时于本机前台按需单次核验所在国家，不会后台追踪或持续定位。</p>
 
       <h2>Does StayClear upload evidence files?</h2>
-      <p>StayClear does not upload or sync attachments to the cloud. Your device backups may include them, depending on your system settings. <a href="privacy.html#storage">See storage and deletion details.</a></p>
+      <p>StayClear does not upload or sync attachments to the cloud. The <code>EvidenceVault/</code> directory and attachment files are excluded from system device backups by code (<code>isExcludedFromBackup = true</code>; files are rejected if verification fails). Trips, profiles, rules and settings (SwiftData / UserDefaults) may still be included in system device backups, depending on your backup settings. <a href="privacy.html#storage">See storage and deletion details.</a></p>
       <h2 lang="zh-Hans">StayClear 会上传证据附件吗？</h2>
-      <p lang="zh-Hans">StayClear 不会将附件上传或同步至云端。系统设备备份可能包含附件，具体取决于您的备份设置。<a href="privacy.html#storage-zh">查看存储与删除说明。</a></p>
+      <p lang="zh-Hans">StayClear 不会将附件上传或同步至云端。<code>EvidenceVault/</code> 证据附件已由代码强制排除系统设备备份（<code>isExcludedFromBackup = true</code>，校验失败拒绝入库）；行程、档案、规则与设置（SwiftData / UserDefaults）仍可能随系统设备备份保存，具体取决于您的备份设置。<a href="privacy.html#storage-zh">查看存储与删除说明。</a></p>
 
       <h2>Can I remove saved records after Pro expires?</h2>
       <p>Yes. Select the traveler who owns the record. In Tax, use the trash button beside a permit. For an attachment, open the relevant day and use the trash button beside the file. Confirm deletion. Removing a permit can change the day count. Removing an attachment unlinks the file and keeps the audit entry. Adding or editing these records requires Pro.</p>
@@ -83,9 +84,9 @@
       <p lang="zh-Hans">可以。先切换到记录所属的旅客档案。在「税务」中轻点居留许可旁的垃圾桶，或打开相应日期，轻点附件旁的垃圾桶，再确认删除。删除许可后，计入的天数可能改变。删除附件会解除文件关联，保留审计记录。新增或修改这些记录仍需 Pro。</p>
 
       <h2>How do I restore purchases or cancel my subscription?</h2>
-      <p>Open Trips → Settings → Restore Purchases in StayClear. To review or cancel an auto-renewing plan, tap Manage Subscriptions in the same settings. Eligible annual subscribers with a 7-day trial can opt into a local reminder, normally on day 5. Allow notifications to receive it. The reminder does not cancel the subscription.</p>
+      <p>Open Trips → Settings → Restore Purchases in StayClear. To review or cancel an auto-renewing plan, tap Manage Subscriptions in the same settings. Eligible annual subscribers with a 7-day trial have a local Day-5 reminder preference enabled by default (optional; requires notification permission to deliver and can be turned off anytime). It defaults to 10:00 AM on day 5 (device time), or advances to day 4 at 6:00 PM if needed to leave at least 48 hours before renewal. If notifications are unavailable, you can export a local .ics calendar reminder as a fallback. The reminder does not cancel the subscription.</p>
       <h2 lang="zh-Hans">如何恢复购买或取消订阅？</h2>
-      <p lang="zh-Hans">打开 StayClear 的「行程 → 设置 → 恢复购买」。要查看或取消自动续订，请在同一页轻点「管理订阅」。符合条件的年订阅用户可在 7 天试用期间选择本地提醒，通常在第 5 天收到。请允许通知。提醒不会自动取消订阅。</p>
+      <p lang="zh-Hans">打开 StayClear 的「行程 → 设置 → 恢复购买」。要查看或取消自动续订，请在同一页轻点「管理订阅」。符合条件的 7 天试用年订阅用户默认开启第 5 天提醒偏好（可选；需允许系统通知才会送达，可随时关闭）。默认在设备时间第 5 天 10:00 触发，若距续订不足 48 小时则提前至第 4 天 18:00；若通知不可用，可导出本地 .ics 日历文件作为兜底提醒。提醒不会自动取消订阅。</p>
 
       <h2>Why did a short stop get flagged as possible transit?</h2>
       <p>During a photo scan, a stop lasting up to 6 hours between observations in other countries may be flagged if the gap on each side is at most 24 hours. Check whether you entered the country before you decide to count the stop.</p>
@@ -99,6 +100,7 @@
 
       <p style="margin-top:24px;font-size:13px;"><strong>Disclaimer</strong> · StayClear provides personal day-count estimates for reference only. It offers no legal, immigration, or tax advice. Check your circumstances with the relevant authority or a qualified adviser.</p>
       <p lang="zh-Hans" style="font-size:13px;"><strong>免责声明</strong>　StayClear 仅提供个人停留天数估算，供您参考，不构成法律、移民或税务建议。请向主管部门或具备资质的专业人士核实个人情况。</p>
+      <p style="margin-top:16px;font-size:13px;">© 2026 StayClear · <a href="privacy.html">Privacy Policy / 隐私政策</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA / Apple 标准许可协议</a></p>
     </article>
   </div>
 </body>
